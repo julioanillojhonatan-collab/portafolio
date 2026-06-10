@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PORTAFOLIO WEB</title>
+
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+
+<header>
+  <img src="imagenes/tatan.png" width="20%%">
+  <p>Ｄｉｓｅñａｄｏｒ Ｈｉｐｅｒｍｅｄｉａ </p>
+</header>
+
+<button class="menu-toggle" onclick="toggleMenu()">
+☰
+</button>
+
+<nav id="menu">
+  <a href="#" onclick="mostrar('inicio')">Inicio</a>
+  <a href="#" onclick="mostrar('acerca')">Acerca de mí</a>
+  <a href="#" onclick="mostrar('servicios')">Mis servicios</a>
+  <a href="#" onclick="mostrar('Mis trabajos')">Trabajos</a>
+  <a href="#" onclick="mostrar('contacto')">Contacto</a>
+</nav>
+<section id="inicio" class="active">
+ <img src="imagenes/banner-gif.gif" alt="" width="60%">
+  <h2>Inicio</h2>
+  <div class="card">
+    <p>Bienvenido a mi sitio web. Aquí encontrarás información sobre mis proyectos, habilidades y servicios como diseñador hipermedia.</p>
+    
+    <p>En este portafolio web exploraras algunos de mis trabajo, donde expongo mis habilidades como diseñador y mi creatividad para desarrollar
+       elementos visuales atractivos. Este espacio refleja mi estilo, experiencia y el enfoque que aplico en cada uno de mis trabajos.</p>
+    <img src="imagenes/tt.png" alt="Imagen de portada" width="200">
+  </div>
+</section>
+
+<section id="acerca">
+  <h2>Quien soy</h2>
+  <div class="card">
+  
+ <img src="imagenes/yo.png" alt="" width="14%"></p> 
+    <p>Soy Jhonatan Julio, diseñador hipermedia con habilidades en diseño web, ilustración y creación de contenido digital. Me interesa desarrollar proyectos visuales que comuniquen ideas de forma clara, creativa y atractiva.
+
+<p>Me enfoco en combinar estética y funcionalidad, creando experiencias digitales que no solo se vean bien, sino que también sean intuitivas para el usuario.
+ Disfruto explorar nuevas herramientas, estilos y tendencias para mejorar continuamente mi trabajo.
+Actualmente, sigo fortaleciendo mis habilidades en el área digital, con el objetivo de ofrecer soluciones visuales innovadoras y adaptadas a las necesidades de cada proyecto.
+</p>
+ 
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>Mis servicios</h2>
+  <div class="card">
+    <p>• Diseño web</p>
+    <p>• Creación de contenido digital</p>
+    <p>• Ilustración</p>
+    <p>• Diseño de intrfas</p>
+    <p>• Diseños graficos</p>
+    <p>• Programación</p>
+
+  </div>
+</section>
+
+<section id="Mis trabajos">
+  <h2>Mis trabajos</h2>
+  <div class="card">
+    <img src="imagenes/flyer-barberia.jpg" alt="Mi foto" width="21%">
+    <img src="imagenes/money.jpg" alt="More Money" width="25%">
+    <img src="imagenes/monstro derretido.jpg" alt="Monstruo" width="23%">
+    <img src="imagenes/astronauta 2.png" alt="" width="22%">
+    <img src="imagenes/spray deretido.jpg" alt="" width="25%">
+    <img src="imagenes/drill4.png" alt="" width="32%">
+    <img src="imagenes/ACTIVOS.gif" alt="" width="14%">
+    <img src="imagenes/codpoints.gif" alt="" width="25%">
+    <img src="imagenes/CP-DOBLES.gif" alt="" width="25%">
+    <img src="imagenes/QUE-ESPERAS12.gif" alt="" width="25%">
+    <img src="imagenes/conejo bad.jpg" alt="" width="21%">
+    <img src="imagenes/rana.jpg" alt="" width="21%">
+    
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <div class="card">
+  
+  <form action="https://formsubmit.co/julioanillojhonatan@gmail.com" method="POST"> 
+    <label for="name"></label>
+        <input type="text" name="name" id="name" placeholder="Nombre" >
+        <label for="phone"></label>
+        <input type="tel" name="phone" id="phone" placeholder="Telefono" >       
+        <label for="email"></label>
+        <input type="email" name="email" id="email" placeholder="Email">       
+        <label for="message"></label>
+        <textarea name="message" id="message" cols="30" rows="5" placeholder="Mensaje"></textarea>       
+        <div class="form-txt">
+            
+        </div>       
+        <input class="btn" type="submit" value="Enviar" >
+    </div>
+</form>
+  </div>
+</section>
+
+<script>
+  function mostrar(seccion) {
+    const secciones = document.querySelectorAll('section');
+    secciones.forEach(sec => sec.classList.remove('active'));
+    document.getElementById(seccion).classList.add('active');
+
+    if (window.innerWidth <= 768) {
+      document.getElementById('menu').classList.remove('show');
+    }
+  }
+
+  function toggleMenu() {
+    document.getElementById('menu').classList.toggle('show');
+  }
+</script>
+
+</body>
+</html>

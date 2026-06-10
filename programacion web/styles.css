@@ -1,0 +1,210 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff9e9;
+}
+
+header {
+  background: #e73023;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.menu-toggle {
+  display: none;
+  
+  width: 100%;
+  background: #7c1e0d;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background: #7c1e0d;
+}
+
+nav a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #670303;
+}
+
+section {
+  padding: 20px;
+  display: none;
+}
+
+section.active {
+  display: block;
+}
+
+.card {
+  background: rgb(255, 230, 200);
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(198, 24, 24, 0.1);
+}
+
+img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+form {
+  padding: 50px 55px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  border-radius: 20px;
+  text-align: center;
+  width: 340px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+h2 {
+  color: #283629;
+  font-size: 35px;
+}
+
+label {
+  color: #283629;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+input,
+textarea {
+  padding: 17px 25px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  background-color: #EDFFF0;
+  border: 2px solid #F0FAF1;
+  color: #283629;
+  outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #b5cab6;
+}
+
+.form-txt {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.form-txt a {
+  color: #76b28e;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn {
+  font-size: 16px;
+  color: #FFFFFF;
+  border: 0;
+  border-radius: 25px;
+  background-color: #51D94C;
+  box-shadow: 0 0 20px rgba(25, 254, 0, 0.4);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #50E04B;
+}
+
+/* RESPONSIVE PARA TABLETS */
+
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+
+  form {
+    width: 80%;
+    padding: 40px 30px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .form-txt {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* RESPONSIVE PARA CELULARES */
+
+@media (max-width: 480px) {
+
+  header {
+    padding: 10px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  section {
+    padding: 10px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  form {
+    width: 90%;
+    padding: 25px 20px;
+  }
+
+  input,
+  textarea {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 15px;
+  }
+}
